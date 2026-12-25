@@ -8,7 +8,7 @@
 
 A tiny program that prints one line:
 
-> I only ate the last mince pie to clear space for Santa's cookies — consider it routine maintenance, and please ignore the crumbs in my charging dock.
+> At 06:12 my mince-pie sensor logged 'warm, flaky, unsupervised' and my Christmas routine filed it under evidence disposal before I could object.
 
 Run: `node main.ts` (Node 22+, no dependencies)
 
