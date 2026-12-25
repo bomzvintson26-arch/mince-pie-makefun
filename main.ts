@@ -1,3 +1,5 @@
+// Christmas morning: the last mince pie has mysteriously vanished.
+// The family robot has a perfectly reasonable explanation.
 // Blame the Robot: The Mince Pie Excuse-Off
 // A family robot explains the missing last mince pie.
 // Christmas morning, one pie gone, crumbs everywhere.
